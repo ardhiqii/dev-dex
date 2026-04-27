@@ -1,0 +1,19 @@
+{
+  "name": "dev-dex",
+  "version": "1.0.0",
+  "description": "Pokemon EXP system powered by GitHub commits + Digital Garden",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:web": "pnpm --filter @dev-dex/web dev",
+    "dev:extension": "pnpm --filter @dev-dex/extension dev",
+    "build": "pnpm -r --parallel build",
+    "build:web": "pnpm --filter @dev-dex/web build",
+    "build:extension": "pnpm --filter @dev-dex/extension build",
+    "lint": "pnpm -r lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.2"
+}
